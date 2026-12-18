@@ -19,10 +19,10 @@
     "url": "https://pan.baidu.com/s/1oGRVjsakr1RhLVlZSLPeHw?pwd=eii6",
     "notes": "新增卡拉OK歌词模式和用户交流群；播报条、卡拉OK可换字体颜色和背景（新增微信灰、微信绿），条拉短时按钮自动收进“⋯”；滚轮翻页、能翻回上一章末尾，播报条可回看、自动跨章；登录、目录、笔记等弹窗在小窗口里也能完整显示；托盘菜单更紧凑美观；修复多处翻页和显示问题。",
     "asar": {
-      "version": "2.72.108",
-      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.108-win32-e22.asar",
-      "sha256": "edc98549d5fafecf15082840739b7d25eaa64afa8089ed5c2effe6db10e2e03c",
-      "sig": "+IR8MdcqL4XLD92cShbKqTx8xRhlf7ovkeSAOsO9kNXew0iEp13xaABI0sTueH6LzM0NmEzSs6oMD/0UaRkZBQ==",
+      "version": "2.73.1",
+      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.73.1-win32-e22.asar",
+      "sha256": "91a984b0f9b87062877a8e6ee565b7c3f9883699003327b41f0c614210fe0b98",
+      "sig": "5lc+fMJHNugcyeDjI+6zavMQ8jFvz/jbtsRIHElUZgP9FqcpEeZhf/LQx7LzLABpznDd78ytsDtWsH6opcNCBw==",
       "runtime": "win32-e22"
     }
   },
